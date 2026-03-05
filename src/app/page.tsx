@@ -42,7 +42,7 @@ export default function LandingPage() {
       <div id="hero" data-section="hero">
         <HeroSplitKpi
           title="Creative Solutions That Drive Results"
-          description="We craft exceptional digital experiences that transform your vision into reality. From concept to launch, we partner with forward-thinking brands to create digital products that matter."
+          description="We craft digital experiences that increase conversions by 45% and accelerate time-to-market by 3x. From concept to launch, we partner with forward-thinking brands to deliver measurable business impact."
           tag="Award-Winning Agency"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
