@@ -230,7 +230,7 @@ export default function LandingPage() {
           animationType="entrance-slide"
           background={{ variant: "sparkles-gradient" }}
           buttons={[
-            { text: "Schedule Consultation", href: "mailto:hello@webild.io" },
+            { text: "Book Free Consultation (30 mins)", href: "mailto:hello@webild.io" },
             { text: "View Portfolio", href: "#testimonials" }
           ]}
           useInvertedBackground={true}
