@@ -20,7 +20,7 @@ export default function LandingPage() {
       borderRadius="pill"
       contentWidth="medium"
       sizing="medium"
-      background="aurora"
+      background="circleGradient"
       cardStyle="layered-gradient"
       primaryButtonStyle="gradient"
       secondaryButtonStyle="glass"
@@ -46,7 +46,7 @@ export default function LandingPage() {
           tag="Award-Winning Agency"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          background={{ variant: "aurora" }}
+          background={{ variant: "glowing-orb" }}
           kpis={[
             { value: "150+", label: "Projects Delivered" },
             { value: "98%", label: "Client Satisfaction" },
@@ -89,15 +89,15 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              tag: "Strategy",              title: "Discovery & Strategy",              subtitle: "Building your digital foundation",              description: "We dive deep into understanding your business, audience, and competitive landscape. Our strategic approach ensures every design and development decision aligns with your goals and drives measurable results.",              imageSrc: "http://img.b2bpic.net/free-photo/executives-looking-new-strategy_1098-1869.jpg?_wi=1",              imageAlt: "Strategic planning session"
+              tag: "Strategy",              title: "Discovery & Strategy",              subtitle: "Building your digital foundation",              description: "We dive deep into understanding your business, audience, and competitive landscape. Our strategic approach ensures every design and development decision aligns with your goals and drives measurable results.",              imageSrc: "http://img.b2bpic.net/free-photo/executives-looking-new-strategy_1098-1869.jpg",              imageAlt: "Strategic planning session"
             },
             {
               id: 2,
-              tag: "Design",              title: "Design Excellence",              subtitle: "Crafting beautiful experiences",              description: "Our award-winning design team creates visually stunning interfaces that are intuitive and accessible. We combine aesthetics with functionality to deliver designs that captivate and convert.",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-working-desk_23-2149930935.jpg?_wi=1",              imageAlt: "Web design showcase"
+              tag: "Design",              title: "Design Excellence",              subtitle: "Crafting beautiful experiences",              description: "Our award-winning design team creates visually stunning interfaces that are intuitive and accessible. We combine aesthetics with functionality to deliver designs that captivate and convert.",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-working-desk_23-2149930935.jpg",              imageAlt: "Web design showcase"
             },
             {
               id: 3,
-              tag: "Development",              title: "Development & Tech",              subtitle: "Building robust solutions",              description: "We build scalable, performant web applications using cutting-edge technologies. Our developers ensure clean code, optimal performance, and seamless user experiences across all devices.",              imageSrc: "http://img.b2bpic.net/free-photo/programming-software-code-application-technology-concept_53876-123931.jpg?_wi=1",              imageAlt: "Development workspace"
+              tag: "Development",              title: "Development & Tech",              subtitle: "Building robust solutions",              description: "We build scalable, performant web applications using cutting-edge technologies. Our developers ensure clean code, optimal performance, and seamless user experiences across all devices.",              imageSrc: "http://img.b2bpic.net/free-photo/programming-software-code-application-technology-concept_53876-123931.jpg",              imageAlt: "Development workspace"
             }
           ]}
           textboxLayout="default"
@@ -142,22 +142,22 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           testimonials={[
             {
-              id: "1",              name: "Sarah Chen, CEO of TechVenture",              date: "Date: 15 November 2024",              title: "Transformed Our Digital Presence",              quote: "Webild didn't just build us a website—they fundamentally transformed how we connect with our customers. The strategic approach, attention to detail, and commitment to excellence was evident throughout the entire process.",              tag: "Enterprise",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "Sarah Chen",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg?_wi=1"
+              id: "1",              name: "Sarah Chen, CEO of TechVenture",              date: "Date: 15 November 2024",              title: "Transformed Our Digital Presence",              quote: "Webild didn't just build us a website—they fundamentally transformed how we connect with our customers. The strategic approach, attention to detail, and commitment to excellence was evident throughout the entire process.",              tag: "Enterprise",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "Sarah Chen",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg"
             },
             {
-              id: "2",              name: "Marcus Johnson, Founder of EcoStart",              date: "Date: 22 October 2024",              title: "Exceeded All Our Expectations",              quote: "Working with this team was refreshing. They listened to our vision, challenged our assumptions in the best way, and delivered a product that not only looked amazing but performed beautifully. Our conversion rates increased by 45%.",              tag: "Startup",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "Marcus Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg?_wi=2"
+              id: "2",              name: "Marcus Johnson, Founder of EcoStart",              date: "Date: 22 October 2024",              title: "Exceeded All Our Expectations",              quote: "Working with this team was refreshing. They listened to our vision, challenged our assumptions in the best way, and delivered a product that not only looked amazing but performed beautifully. Our conversion rates increased by 45%.",              tag: "Startup",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "Marcus Johnson",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg"
             },
             {
-              id: "3",              name: "Elena Rodriguez, CMO of GlobalBrand Co",              date: "Date: 8 September 2024",              title: "Creative Excellence and Partnership",              quote: "The team at Webild brings together strategic thinking and creative brilliance. They didn't just execute—they partnered with us as true collaborators. The results speak for themselves with significant growth in brand engagement.",              tag: "Enterprise",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "Elena Rodriguez",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg?_wi=3"
+              id: "3",              name: "Elena Rodriguez, CMO of GlobalBrand Co",              date: "Date: 8 September 2024",              title: "Creative Excellence and Partnership",              quote: "The team at Webild brings together strategic thinking and creative brilliance. They didn't just execute—they partnered with us as true collaborators. The results speak for themselves with significant growth in brand engagement.",              tag: "Enterprise",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "Elena Rodriguez",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg"
             },
             {
-              id: "4",              name: "David Park, Director of FinanceFlow",              date: "Date: 12 August 2024",              title: "Professional, Reliable, Exceptional",              quote: "From the initial consultation to post-launch support, everything was handled with professionalism and expertise. The website they built is not only beautiful but also perfectly aligned with our brand values and business objectives.",              tag: "SMB",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "David Park",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg?_wi=4"
+              id: "4",              name: "David Park, Director of FinanceFlow",              date: "Date: 12 August 2024",              title: "Professional, Reliable, Exceptional",              quote: "From the initial consultation to post-launch support, everything was handled with professionalism and expertise. The website they built is not only beautiful but also perfectly aligned with our brand values and business objectives.",              tag: "SMB",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "David Park",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg"
             },
             {
-              id: "5",              name: "Amara Williams, VP of CreativeShop",              date: "Date: 5 July 2024",              title: "Game-Changing Partnership",              quote: "Webild brought fresh perspectives and deep expertise to our project. The collaborative process was smooth, transparent, and focused on results. We couldn't be happier with the outcome and the ongoing support.",              tag: "Enterprise",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "Amara Williams",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg?_wi=5"
+              id: "5",              name: "Amara Williams, VP of CreativeShop",              date: "Date: 5 July 2024",              title: "Game-Changing Partnership",              quote: "Webild brought fresh perspectives and deep expertise to our project. The collaborative process was smooth, transparent, and focused on results. We couldn't be happier with the outcome and the ongoing support.",              tag: "Enterprise",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "Amara Williams",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg"
             },
             {
-              id: "6",              name: "James Mitchell, Founder of MediaNext",              date: "Date: 18 June 2024",              title: "Innovation Meets Execution",              quote: "The team understood our vision instantly and executed flawlessly. The attention to detail, the proactive problem-solving, and the commitment to delivering excellence set them apart. Highly recommend for any ambitious project.",              tag: "Growth Stage",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "James Mitchell",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg?_wi=6"
+              id: "6",              name: "James Mitchell, Founder of MediaNext",              date: "Date: 18 June 2024",              title: "Innovation Meets Execution",              quote: "The team understood our vision instantly and executed flawlessly. The attention to detail, the proactive problem-solving, and the commitment to delivering excellence set them apart. Highly recommend for any ambitious project.",              tag: "Growth Stage",              avatarSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              avatarAlt: "James Mitchell",              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg"
             }
           ]}
           textboxLayout="default"
@@ -178,7 +178,7 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           features={[
             {
-              id: "1",              title: "Discovery & Planning",              description: "We begin by understanding your business, goals, and audience. Through discovery workshops and research, we create a strategic roadmap that guides all subsequent work.",              media: { imageSrc: "http://img.b2bpic.net/free-photo/executives-looking-new-strategy_1098-1869.jpg?_wi=2" },
+              id: "1",              title: "Discovery & Planning",              description: "We begin by understanding your business, goals, and audience. Through discovery workshops and research, we create a strategic roadmap that guides all subsequent work.",              media: { imageSrc: "http://img.b2bpic.net/free-photo/executives-looking-new-strategy_1098-1869.jpg" },
               items: [
                 { icon: Users, text: "Stakeholder interviews" },
                 { icon: Lightbulb, text: "Ideation workshops" },
@@ -187,7 +187,7 @@ export default function LandingPage() {
               reverse: false
             },
             {
-              id: "2",              title: "Design & Strategy",              description: "Our design team creates compelling wireframes and high-fidelity designs that bring your vision to life. We focus on user experience, accessibility, and conversion optimization.",              media: { imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-working-desk_23-2149930935.jpg?_wi=2" },
+              id: "2",              title: "Design & Strategy",              description: "Our design team creates compelling wireframes and high-fidelity designs that bring your vision to life. We focus on user experience, accessibility, and conversion optimization.",              media: { imageSrc: "http://img.b2bpic.net/free-photo/top-view-man-working-desk_23-2149930935.jpg" },
               items: [
                 { icon: Palette, text: "Visual design" },
                 { icon: Layout, text: "UX/UI optimization" },
@@ -196,7 +196,7 @@ export default function LandingPage() {
               reverse: true
             },
             {
-              id: "3",              title: "Development & Testing",              description: "Our developers build robust, performant solutions using modern technologies. We implement comprehensive testing to ensure quality, security, and optimal performance across all devices.",              media: { imageSrc: "http://img.b2bpic.net/free-photo/programming-software-code-application-technology-concept_53876-123931.jpg?_wi=2" },
+              id: "3",              title: "Development & Testing",              description: "Our developers build robust, performant solutions using modern technologies. We implement comprehensive testing to ensure quality, security, and optimal performance across all devices.",              media: { imageSrc: "http://img.b2bpic.net/free-photo/programming-software-code-application-technology-concept_53876-123931.jpg" },
               items: [
                 { icon: Code, text: "Full-stack development" },
                 { icon: Bug, text: "QA testing" },
@@ -228,7 +228,7 @@ export default function LandingPage() {
         <ContactText
           text="Ready to transform your vision into a powerful digital experience? Let's create something extraordinary together. Get in touch with our team today."
           animationType="entrance-slide"
-          background={{ variant: "glowing-orb" }}
+          background={{ variant: "sparkles-gradient" }}
           buttons={[
             { text: "Schedule Consultation", href: "mailto:hello@webild.io" },
             { text: "View Portfolio", href: "#testimonials" }
